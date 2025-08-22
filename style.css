@@ -1,0 +1,31 @@
+body {
+    background-color: black;
+    background-image: url("src/Fundoa.jpg");
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+*{
+    text-align: center;
+    color: white;
+}
+
+.letra {
+    background-color: black;
+    padding: 20px;
+    margin-left: 650px;
+    margin-right: 650px;
+    opacity: 85%;
+}   
+
+h1{
+    font-size: 100px;
+    background-color: black;
+    padding: 20px;
+}
+
+.atv{
+    background-color: black;
+    padding: 20px;
+    margin-left: 650px;
+    margin-right: 650px;
+}
